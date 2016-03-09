@@ -9,4 +9,6 @@ The main features of Aigaion are the topic tree and the notes. The topic tree is
 
 [[the-topic-tree|The topic tree]]
 
-[[attachments|Attachments]]
+[[attachments]]
+
+[[Accounts]]
