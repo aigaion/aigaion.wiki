@@ -1,5 +1,7 @@
 # Aigaion help files
 
+[[attachments]]
+
 ## Introduction
 
 The Aigaion system is used to maintain an annotated bibliography. This can be your own personal bibliography, or a database that is shared between a group of people working on similar topics.
