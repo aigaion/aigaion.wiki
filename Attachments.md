@@ -1,8 +1,8 @@
-Attachments
+## Attachments
 
 It is possible to attach files to your publications in two ways: by uploading them to the server, and as a 'remote' link to a document somewhere on the web. Upon import, the import data is scanned for links to attachments, which are then automatically stored as remote attachments for the imported entries. 'Remote' attachments may at a later time be downloaded to the server and turned into 'server stored attachments' with a single command.
 
-Why attachments?
+### Why attachments?
 
 When building up a bibliography, it is not uncommon that one spends a lot of time tracking down not only the bibliographic information for new entries, but also tracking down the content of the papers themselves. And then, when you have finally obtained the file and printed it out, you forget the print-out somewhere on the plane... and have to do it all again. Or you could of course have attached the electronic version of the paper to your Aigaion database - then at least you can print it out a second time without a long search.
 
