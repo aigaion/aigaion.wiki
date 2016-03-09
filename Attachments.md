@@ -6,11 +6,11 @@ It is possible to attach files to your publications in two ways: by uploading th
 
 When building up a bibliography, it is not uncommon that one spends a lot of time tracking down not only the bibliographic information for new entries, but also tracking down the content of the papers themselves. And then, when you have finally obtained the file and printed it out, you forget the print-out somewhere on the plane... and have to do it all again. Or you could of course have attached the electronic version of the paper to your Aigaion database - then at least you can print it out a second time without a long search.
 
-Attachments and public access rights
+### Attachments and public access rights
 
 When you have downloaded a publication, e.g. from the publishers site or from your library, you do not necessarily have the right to make that file public to all the world. It is a good idea not to set the access level of a publication to 'public' unless you are very certain of your right to do so. When in doubt, keep the attachment intern or private, and use the DOI to give anonymous guests access to the publication contents.
 
-Remote attachments vs DOI
+### Remote attachments vs DOI
 
 A DOI is a Digital Object Identifier. "They are used to provide current information, including where they (or information about them) can be found on the Internet. Information about a digital object may change over time, including where to find it, but its DOI name will not change." (source: www.doi.org).
 
@@ -18,7 +18,7 @@ When you know the DOI of a paper, you can always find the paper by appending the
 
 The difference with remote attachments (URL links) is that a DOI always stays the same, whereas an URL will probably be outdated as soon as the publisher changes his web site.
 
-Common problems
+### Common problems
 
 The most common problems and errors with uploading attachments are:
 
